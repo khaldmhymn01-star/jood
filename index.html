@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JOOD</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background:
+                radial-gradient(circle at top, #30230d 0%, #080808 45%, #000 100%);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 430px;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        /* صورة البروفايل */
+        .profile {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #c99a32;
+            box-shadow:
+                0 0 15px #c99a32,
+                0 0 40px rgba(201, 154, 50, 0.35);
+            margin-bottom: 18px;
+        }
+
+        .name {
+            font-size: 38px;
+            letter-spacing: 8px;
+            color: #d4a63d;
+            text-shadow: 0 0 15px rgba(212, 166, 61, 0.6);
+            margin-bottom: 8px;
+        }
+
+        .bio {
+            color: #aaa;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .link {
+            display: block;
+            padding: 16px;
+            border: 1px solid #9c7626;
+            border-radius: 14px;
+            color: #e5c46a;
+            text-decoration: none;
+            background: rgba(20, 15, 5, 0.75);
+            box-shadow: 0 0 10px rgba(201, 154, 50, 0.12);
+            transition: 0.3s;
+            font-weight: bold;
+        }
+
+        .link:hover {
+            transform: scale(1.04);
+            background: #c99a32;
+            color: #080808;
+            box-shadow: 0 0 25px rgba(201, 154, 50, 0.65);
+        }
+
+        .footer {
+            margin-top: 30px;
+            color: #666;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1 class="name">JOOD</h1>
+
+        <p class="bio">
+            Welcome to my world 👑
+        </p>
+
+        <div class="links">
+
+            <a class="link"
+               href="https://instagram.com/j0d_m"
+               target="_blank">
+                📷 Instagram
+            </a>
+
+            <a class="link"
+               href="#"
+               target="_blank">
+                🎮 Discord
+            </a>
+
+            <a class="link"
+               href="#"
+               target="_blank">
+                🎵 TikTok
+            </a>
+
+        </div>
+
+        <div class="footer">
+            © 2026 JOOD
+        </div>
+
+    </div>
+
+</body>
+</html>
